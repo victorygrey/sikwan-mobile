@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "mobile",
-    "slug": "mobile",
+    "name": "SIKWAN",
+    "slug": "sikwan-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -21,10 +21,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.victorygrey.sikwanmobile"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "4483e2c3-38de-46be-8608-a5eb6f6de3c1"
+      }
+    },
+    "owner": "victorygrey"
+    // "install": {
+    //   "exclude": ["react", "react-native", "react-native-svg", "react-native-worklets"]
+    // }
   }
 }
