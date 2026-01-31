@@ -39,11 +39,20 @@ export default function App() {
   );
 
   useEffect(() => {
-    supabase.auth.getSession().then(({ data: { session } }: any) => {
-      if (session) {
-        fetchProfile(session.user.id);
+    const checkSession = async () => {
+      try {
+        const {
+          data: { session },
+        } = await supabase.auth.getSession();
+        if (session) {
+          fetchProfile(session.user.id);
+        }
+      } catch (error) {
+        console.error("Error checking session:", error);
       }
-    });
+    };
+
+    checkSession();
 
     const {
       data: { subscription },
